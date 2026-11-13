@@ -19,7 +19,7 @@ const luminositaSfondo = 95;
 let coloriFasce = [];
 
 function setup() {
-  cursor(grab)
+  cursor(CROSS)
   createCanvas(larghezzaCanvas, altezzaCanvas);
   colorMode(HSL, 360, 100, 100);
   rectMode(CENTER);
