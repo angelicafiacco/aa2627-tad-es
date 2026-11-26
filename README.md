@@ -12,7 +12,7 @@ Servono **Visual Studio Code**, **Git**, **OpenCode** e due estensioni, OpenCode
 
 Serve anche un **profilo su [github.com](https://github.com/signup)**. Il nome utente comparirà negli indirizzi dei propri lavori, quindi conviene sceglierlo breve e leggibile. Registrandosi con la posta dell'Accademia si può poi chiedere il [GitHub Student Developer Pack](https://education.github.com/pack), che dà gratuitamente il piano Pro.
 
-Al primo avvio l'agente sceglie da sé un modello gratuito, e per cambiarlo si scrive `/models` nella conversazione e si sceglie dall'elenco; per usare modelli a pagamento occorre prima collegare un account con `/connect`.
+Al primo avvio l'agente sceglie da sé un modello gratuito, e per cambiarlo si scrive `/models` nella conversazione e si sceglie dall'elenco; per usare modelli a pagamento occorre prima collegare un account con `/connect`. Se l'agente si ferma per i limiti dei modelli gratuiti, le soluzioni sono nel capitolo [Se l'agente si ferma](https://codestesie.it/guide/vscode-opencode/#9-se-lagente-si-ferma) della guida.
 
 Le scorciatoie da tastiera indicate qui e più avanti sono quelle di Windows: su macOS, al posto di `Ctrl`, si usa `Cmd`.
 
@@ -81,6 +81,8 @@ Cinque comandi sono stati scritti per questo corso e funzionano solo in questo r
 - `/verifica es1`: confronta il lavoro con i vincoli della consegna e dice quali non sono rispettati;
 - `/consegna es1`: controlla, pubblica e ricorda l'indirizzo da segnalare.
 - `/aggiorna`: porta i file del corso all'ultima versione del modello, senza toccare le esercitazioni.
+
+Gli stessi cinque comandi funzionano anche nella chat di GitHub Copilot, per chi usa quella.
 
 Gli altri sono di OpenCode e funzionano in qualsiasi cartella. I più utili:
 

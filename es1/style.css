@@ -1,13 +1,16 @@
 html,
 body {
   margin: 0;
-  height: 100%;
+  padding: 0;
   background: #ffffff;
 }
 
 body {
-  display: grid;
-  place-items: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  align-items: safe center;
 }
 
 canvas {
